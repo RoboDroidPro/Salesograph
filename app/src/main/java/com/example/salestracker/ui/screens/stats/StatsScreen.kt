@@ -99,7 +99,7 @@ fun StatsScreen(
                     sales = uiState.filteredSaleEventWithItems
                 )
                 viewModel.onAction(StatsAction.HideExportDialog)
-            },
+            }/*,
             onExportQuickBooks = {
                 ReportExporter.exportQuickBooks(
                     context = context,
@@ -107,7 +107,7 @@ fun StatsScreen(
                     sales = uiState.filteredSaleEventWithItems
                 )
                 viewModel.onAction(StatsAction.HideExportDialog)
-            }
+            }*/
         )
     }
 
@@ -456,7 +456,7 @@ fun ExportOptionsDialog(
     onShareText: () -> Unit,
     onExportPdf: () -> Unit,
     onExportCsv: () -> Unit,
-    onExportQuickBooks: () -> Unit
+    onExportQuickBooks: () -> Unit = {}
 ) {
     AlertDialog(
         onDismissRequest = onDismiss,
@@ -568,6 +568,7 @@ fun ExportOptionsDialog(
                     }
                 }
 
+                /*
                 TextButton(
                     onClick = onExportQuickBooks,
                     modifier = Modifier.fillMaxWidth()
@@ -585,6 +586,7 @@ fun ExportOptionsDialog(
                         BetaBadge()
                     }
                 }
+                */
             }
         },
         confirmButton = {

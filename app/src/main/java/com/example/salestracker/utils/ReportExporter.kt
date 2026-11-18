@@ -301,6 +301,7 @@ object ReportExporter {
         shareFile(context, csvFile, "text/csv")
     }
 
+    /*
     fun exportQuickBooks(
         context: Context,
         clerkName: String,
@@ -331,6 +332,7 @@ object ReportExporter {
         }
         shareFile(context, iifFile, "text/plain")
     }
+    */
 
     private fun shareFile(context: Context, file: File, mimeType: String) {
         val uri = FileProvider.getUriForFile(
