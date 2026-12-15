@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "SwiftSales"
+rootProject.name = "Salesograph"
 include(":app")

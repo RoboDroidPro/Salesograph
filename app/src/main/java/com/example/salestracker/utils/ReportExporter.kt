@@ -262,7 +262,7 @@ object ReportExporter {
 
         pdfDocument.finishPage(page)
 
-        val pdfFile = File(context.cacheDir, "SwiftSales_Report_${System.currentTimeMillis()}.pdf")
+        val pdfFile = File(context.cacheDir, "Salesograph_Report_${System.currentTimeMillis()}.pdf")
         FileOutputStream(pdfFile).use { out ->
             pdfDocument.writeTo(out)
         }
@@ -277,7 +277,7 @@ object ReportExporter {
         periodText: String,
         sales: List<SaleEventWithItems>
     ) {
-        val csvFile = File(context.cacheDir, "SwiftSales_Report_${System.currentTimeMillis()}.csv")
+        val csvFile = File(context.cacheDir, "Salesograph_Report_${System.currentTimeMillis()}.csv")
         csvFile.printWriter().use { out ->
             out.println(context.getString(R.string.report_header_title))
             if (clerkName.isNotBlank()) out.println("\"${context.getString(R.string.report_clerk_label, clerkName)}\"")
@@ -307,7 +307,7 @@ object ReportExporter {
         clerkName: String,
         sales: List<SaleEventWithItems>
     ) {
-        val iifFile = File(context.cacheDir, "SwiftSales_QuickBooks_${System.currentTimeMillis()}.iif")
+        val iifFile = File(context.cacheDir, "Salesograph_QuickBooks_${System.currentTimeMillis()}.iif")
         iifFile.printWriter().use { out ->
             out.println("!TRNS\tTRNSID\tTRNSTYPE\tDATE\tACCNT\tNAME\tAMOUNT\tDOCNUM\tMEMO")
             out.println("!SPL\tSPLID\tTRNSTYPE\tDATE\tACCNT\tNAME\tAMOUNT\tDOCNUM\tMEMO")

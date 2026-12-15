@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">SwiftSales</string>
+    <string name="app_name">Salesograph</string>
 
     <string name="add_sale">Agregar venta</string>
     <string name="save_success">Venta guardada.</string>
@@ -109,7 +109,7 @@
     <string name="report_preview_title">Vista previa del informe de texto</string>
 
     <!-- Cadenas de informes de exportación -->
-    <string name="report_header_title">INFORME SWIFTSALES</string>
+    <string name="report_header_title">INFORME SALESOGRAPH</string>
     <string name="report_clerk_label">Cajero / Vendedor: %1$s</string>
     <string name="report_period_label">Período: %1$s</string>
     <string name="report_generated_label">Generado: %1$s</string>
@@ -128,9 +128,9 @@
     <!-- Help & About Screen -->
     <string name="help_about_title">Ayuda y Acerca de</string>
     <string name="go_to_help_description">Ir a Ayuda y Acerca de</string>
-    <string name="about_section_title">Acerca de SwiftSales</string>
+    <string name="about_section_title">Acerca de Salesograph</string>
     <string name="app_version_label">Versión 1.0.0</string>
-    <string name="app_description">SwiftSales es una aplicación rápida y sin conexión para el registro de ventas y generación de recibos, diseñada para pequeños negocios y comerciantes independientes.</string>
+    <string name="app_description">Salesograph es una aplicación rápida y sin conexión para el registro de ventas y generación de recibos, diseñada para pequeños negocios y comerciantes independientes.</string>
     <string name="github_repo_label">Repo GitHub</string>
     <string name="report_issue_label">Reportar "Issue" en GitHub</string>
     <string name="contact_email_label">Contactar soporte</string>
@@ -152,5 +152,5 @@
     <string name="help_reports_content">En Estadísticas tienes un reporte rápido de tus ventas, así como la opción de exportarlas a PDF, CSV o QuickBooks (.iif):\n• Selección de filtro: Puedes escoger un filtro de tiempo para mostrar solo las ventas del período determinado. Si no ves ventas, intenta usar \"Todo el período\".\n• Vendedor: El campo Vendedor se usa para incluir tu nombre en el reporte. Útil si eres empleado y deseas especificar quién realizó las ventas.\n• Exportar datos: Cuando hayas revisado la vista previa y estés satisfecho, selecciona \"Exportar datos\" y escoge el formato adecuado.\n• Vista previa: Revisa la vista previa para asegurar que los datos a exportar sean correctos.</string>
 
     <string name="help_dev_note_title">Nota del Desarrollador, Privacidad y Control</string>
-    <string name="help_dev_note_content">Espero que esta aplicación sea de gran ayuda para ti. Como desarrollador, mi meta fue producir una solución sencilla, útil y privada para la gestión de ventas. Por favor recuerda estos principios:\n\n1. Tu información es SÓLO TUYA. Esta aplicación es 100% desconectada e independiente de internet y NO transmite ninguna información sin tu aprobación.\n2. TÚ estás en control de la aplicación (por ejemplo, acciones como hacer una venta en una fecha futura no están restringidas).\n3. TÚ eres responsable por tu uso de esta aplicación.\n\nSi encuentras algún problema o tienes alguna sugerencia, puedes reportar un \"Issue\" en GitHub o enviar un correo electrónico:</string>
+    <string name="help_dev_note_content">Espero que esta aplicación sea de gran ayuda para ti. Como desarrollador, mi meta fue producir una solución sencilla, útil y privada para la gestión de ventas. Por favor recuerda estos principios:\n\n1. Tu información es SÓLO TUYA. Salesograph es 100% desconectada e independiente de internet y NO transmite ninguna información sin tu aprobación.\n2. TÚ estás en control de la aplicación (por ejemplo, acciones como hacer una venta en una fecha futura no están restringidas).\n3. TÚ eres responsable por tu uso de esta aplicación.\n\nSi encuentras algún problema o tienes alguna sugerencia, puedes reportar un \"Issue\" en GitHub o enviar un correo electrónico:</string>
 </resources>

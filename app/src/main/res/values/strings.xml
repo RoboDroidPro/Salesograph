@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">SwiftSales</string>
+    <string name="app_name">Salesograph</string>
 
     <string name="add_sale">Add Sale</string>
     <string name="save_success">Sale saved.</string>
@@ -109,7 +109,7 @@
     <string name="report_preview_title">Report Text Preview</string>
 
     <!-- Export Report Strings -->
-    <string name="report_header_title">SWIFTSALES REPORT</string>
+    <string name="report_header_title">SALESOGRAPH REPORT</string>
     <string name="report_clerk_label">Clerk / Salesperson: %1$s</string>
     <string name="report_period_label">Period: %1$s</string>
     <string name="report_generated_label">Generated: %1$s</string>
@@ -128,9 +128,9 @@
     <!-- Help & About Screen -->
     <string name="help_about_title">Help &amp; About</string>
     <string name="go_to_help_description">Go to Help and About</string>
-    <string name="about_section_title">About SwiftSales</string>
+    <string name="about_section_title">About Salesograph</string>
     <string name="app_version_label">Version 1.0.0</string>
-    <string name="app_description">SwiftSales is a fast, offline-first sales tracking and receipt generator designed for small businesses and independent merchants.</string>
+    <string name="app_description">Salesograph is a fast, offline-first sales tracking and receipt generator designed for small businesses and independent merchants.</string>
     <string name="github_repo_label">GitHub Repo</string>
     <string name="report_issue_label">Report Issue on GitHub</string>
     <string name="contact_email_label">Email Support</string>
@@ -152,5 +152,5 @@
     <string name="help_reports_content">In Stats &amp; Reports you can get a quick overview of your sales and export reports to PDF, CSV, or QuickBooks (.iif):\n• Timeframe Selection: Choose any time frame button to filter sales. Use \"All Time\" to view all records.\n• Clerk / Salesperson: Optional field to credit sales in exported reports.\n• Export Data Button: Select your desired export format (PDF, CSV, QuickBooks).\n• Report Preview: Check the live preview to verify all figures before exporting.</string>
 
     <string name="help_dev_note_title">Developer Note, Privacy &amp; Control</string>
-    <string name="help_dev_note_content">I hope this app is a great help to you! As the developer, my goal was to build a simple, useful, and private solution for managing sales. Please keep these principles in mind:\n\n1. Your info is YOURS ONLY. SwiftSales is 100% offline and shares NO data without your explicit consent.\n2. YOU control the app. Features like setting future dates are deliberately unrestricted.\n3. YOU are responsible for how you use this app.\n\nIf you encounter any issues or have feedback, feel free to report an Issue on GitHub or send an email:</string>
+    <string name="help_dev_note_content">I hope this app is a great help to you! As the developer, my goal was to build a simple, useful, and private solution for managing sales. Please keep these principles in mind:\n\n1. Your info is YOURS ONLY. Salesograph is 100% offline and shares NO data without your explicit consent.\n2. YOU control the app. Features like setting future dates are deliberately unrestricted.\n3. YOU are responsible for how you use this app.\n\nIf you encounter any issues or have feedback, feel free to report an Issue on GitHub or send an email:</string>
 </resources>

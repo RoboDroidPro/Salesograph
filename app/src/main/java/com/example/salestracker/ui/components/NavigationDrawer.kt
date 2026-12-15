@@ -40,7 +40,7 @@ fun SalesNavDrawer(
     onNavToStats: () -> Unit = {},
     onNavToHelp: () -> Unit = {},
     drawerState: DrawerState = DrawerState(DrawerValue.Closed),
-    headerTitle: String = "SwiftSales",
+    headerTitle: String = "Salesograph",
     content: @Composable () -> Unit = {}
 ) {
     ModalNavigationDrawer(
@@ -59,7 +59,7 @@ fun SalesNavDrawer(
 
 @Composable
 fun SalesDrawerSheet(
-    headerTitle: String = "SwiftSales",
+    headerTitle: String = "Salesograph",
     onSettingsClick: () -> Unit = {},
     onStatsClick: () -> Unit = {},
     onHelpClick: () -> Unit = {},
@@ -101,7 +101,7 @@ fun SalesDrawerSheet(
 @Composable
 fun DrawerHeader(
     modifier: Modifier = Modifier,
-    headerTitle: String = "SwiftSales"
+    headerTitle: String = "Salesograph"
 ) {
     Column(
         horizontalAlignment = Alignment.CenterHorizontally,

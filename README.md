@@ -1,8 +1,8 @@
-# Swift Sales
+# Salesograph
 
-**Swift Sales** is a modern, offline-first Android application designed to help independent sellers and small businesses transition from paper-based sales records to a streamlined digital workflow.
+**Salesograph** is a modern, offline-first Android application designed to help independent sellers and small businesses transition from paper-based sales records to a streamlined digital workflow.
 
-Built with **Kotlin, Jetpack Compose, and Material 3**, Swift Sales provides a clean interface for managing products and tracking sales while keeping data available locally without requiring an internet connection.
+Built with **Kotlin, Jetpack Compose, and Material 3**, Salesograph provides a clean interface for managing products and tracking sales while keeping data available locally without requiring an internet connection.
 
 ## 📱 Screenshots
 
@@ -59,7 +59,7 @@ Built with **Kotlin, Jetpack Compose, and Material 3**, Swift Sales provides a c
 
 Navigate to:
 
-**Menu → Settings → Add Product**
+**Menu → Product Catalog → Add Product**
 
 Create the products that will be available when recording sales. Product information and pricing are automatically used when adding items to a sale.
 
@@ -76,7 +76,7 @@ Enter the sale date and buyer information, then add as many products and quantit
 
 ### 4. Manage Products
 
-Products can be added, edited, or removed through **Settings**.
+Products can be added, edited, or removed through **Product Catalog**.
 
 If a product is referenced by an existing sale, the application prevents its deletion to preserve historical sales data.
 
@@ -104,7 +104,7 @@ The exact structure may evolve as the project develops.
 
 ## 💾 Offline-First Design
 
-Swift Sales is designed to work without requiring an internet connection.
+Salesograph is designed to work without requiring an internet connection.
 
 Application data is stored locally using Room over SQLite, allowing information to be accessed immediately and ensuring that the core functionality remains available even when connectivity is unavailable.
 
@@ -118,7 +118,7 @@ Database changes are managed through Room migrations to allow the database schem
 
 ## 🎯 Project Goals
 
-Swift Sales was created with a few simple goals:
+Salesograph was created with a few simple goals:
 
 * Make sales tracking easier than maintaining paper records.
 * Keep frequently used information immediately accessible.
@@ -129,7 +129,7 @@ Swift Sales was created with a few simple goals:
 
 ## 📌 Project Status
 
-Swift Sales is an open-source project under active development.
+Salesograph is an open-source project under active development.
 
 Focus is on keeping the experience useful and straightforward. More features may come as the project evolves!
 
