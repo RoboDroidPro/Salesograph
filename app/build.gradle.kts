@@ -17,7 +17,7 @@ android {
         applicationId = "com.stephentechlabs.swiftsales"
         minSdk = 26
         targetSdk = 36  //updated to 36 to fix play console error
-        versionCode = 3
+        versionCode = 4
         versionName = "1.0.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
