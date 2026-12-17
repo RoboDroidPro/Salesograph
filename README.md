@@ -4,6 +4,8 @@
 
 Built with **Kotlin, Jetpack Compose, and Material 3**, Salesograph provides a clean interface for managing products and tracking sales while keeping data available locally without requiring an internet connection.
 
+🎉 **Salesograph is now available on the Play Store!** View at [Salesograph - Play Store](https://play.google.com/store/apps/details?id=com.stephentechlabs.swiftsales)
+
 ## 📱 Screenshots
 
 ### Sales Overview
@@ -132,6 +134,8 @@ Salesograph was created with a few simple goals:
 Salesograph is an open-source project under active development.
 
 Focus is on keeping the experience useful and straightforward. More features may come as the project evolves!
+
+This app is now available on Play Store - [Salesograph](https://play.google.com/store/apps/details?id=com.stephentechlabs.swiftsales).
 
 ## 📄 License
 
